@@ -1,4 +1,6 @@
-# Moni Labs 0.24.5
+# Moni Labs 0.24.6
 
-* Fix clouds showing through black hole render (thanks Jenya)
-* Fix creative multi logic not being properly team-aware
+* Fix rounding errors when sculk vat starts a recipe with the output exactly half full
+* Microverses now also use qflux to heal at the end of a recipe before switching microverse types
+* Fix ctm for tungstensteel lapogen casing
+* make qflux and primal mana remapping happen coremod-side
