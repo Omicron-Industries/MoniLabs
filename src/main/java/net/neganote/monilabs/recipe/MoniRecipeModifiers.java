@@ -42,6 +42,9 @@ public class MoniRecipeModifiers {
             var stored = tanks.get(0).getFluidInTank(0).getAmount();
             var capacity = tanks.get(0).getTankCapacity(0);
             double x = (double) stored / capacity;
+            if (x == 0.5) {
+                return ModifierFunction.IDENTITY; // to skip formula rounding nonsense
+            }
             double expMod = Math.log(MoniConfig.INSTANCE.values.sculkVatEfficiencyMultiplier) * 2.0;
             double modifier = Math.pow(1.0 / Math.exp(expMod * Math.pow((x - 0.5), 2.0)), 2.0);
             return ModifierFunction.builder()
