@@ -204,6 +204,9 @@ public class MoniLangHandler {
         provider.add("microverse.monilabs.type.shattered", "Shattered");
         provider.add("microverse.monilabs.type.corrupted", "Corrupted");
 
+        provider.add("recipe.capability.microverse.name", "Incorrect microverse type");
+        provider.add("recipe.capability.chroma.name", "Incorrect color");
+
         provider.add("projector.monilabs.tier.1", "Basic");
         provider.add("projector.monilabs.tier.2", "Advanced");
         provider.add("projector.monilabs.tier.3", "Elite");

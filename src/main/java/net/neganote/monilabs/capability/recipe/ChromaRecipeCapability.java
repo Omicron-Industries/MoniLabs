@@ -23,7 +23,7 @@ public class ChromaRecipeCapability extends RecipeCapability<ChromaIngredient> {
     public static final ChromaRecipeCapability CAP = new ChromaRecipeCapability();
 
     protected ChromaRecipeCapability() {
-        super("Chroma", 0xFF00FFFF, true, 10, SerializerColor.INSTANCE);
+        super("chroma", 0xFF00FFFF, true, 10, SerializerColor.INSTANCE);
     }
 
     @Override

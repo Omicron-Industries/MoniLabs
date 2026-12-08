@@ -241,6 +241,8 @@
   "projector.monilabs.tier.2": "Advanced",
   "projector.monilabs.tier.3": "Elite",
   "projector.monilabs.tier.4": "Hyperbolic",
+  "recipe.capability.chroma.name": "Incorrect color",
+  "recipe.capability.microverse.name": "Incorrect microverse type",
   "sculk_vat.monilabs.current_xp_buffer": "XP Stored: %d/%d",
   "tooltip.monilabs.advanced_microverse_projector.description.0": "§7An §Iadvanced machine capable of projecting %s for complex missions into the deepest parts of space.",
   "tooltip.monilabs.advanced_microverse_projector.description.1": "§7Can §fperfectly overclock§7 lower projector §ftier§7 missions §fonce§7.",
